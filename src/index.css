@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-display: 'Readex Pro', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-cairo: 'Cairo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-tajawal: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-almarai: 'Almarai', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-amiri: 'Amiri', serif;
+    --font-kufi: 'Noto Kufi Arabic', 'IBM Plex Sans Arabic', sans-serif;
+    --font-changa: 'Changa', 'IBM Plex Sans Arabic', sans-serif;
+    --font-messiri: 'El Messiri', 'IBM Plex Sans Arabic', sans-serif;
+    --font-mada: 'Mada', 'IBM Plex Sans Arabic', sans-serif;
+    --font-naskh: 'Noto Naskh Arabic', 'Amiri', serif;
+    --font-rubik: 'Rubik', 'IBM Plex Sans Arabic', sans-serif;
+    --font-vazirmatn: 'Vazirmatn', 'IBM Plex Sans Arabic', sans-serif;
+    --font-jakarta: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+    --font-outfit: 'Outfit', 'IBM Plex Sans Arabic', sans-serif;
+    --font-dmsans: 'DM Sans', 'IBM Plex Sans Arabic', sans-serif;
+    --font-manrope: 'Manrope', 'IBM Plex Sans Arabic', sans-serif;
+    --font-playfair: 'Playfair Display', 'Amiri', serif;
+    --font-cormorant: 'Cormorant Garamond', 'Amiri', serif;
+    --font-sora: 'Sora', 'IBM Plex Sans Arabic', sans-serif;
+    --font-firacode: 'Fira Code', 'IBM Plex Sans Arabic', monospace;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    touch-action: manipulation;
+  }
+
+  body {
+    overscroll-behavior-y: contain;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-cairo {
+  font-family: var(--font-cairo);
+}
+
+.font-tajawal {
+  font-family: var(--font-tajawal);
+}
+
+.font-almarai {
+  font-family: var(--font-almarai);
+}
+
+.font-amiri {
+  font-family: var(--font-amiri);
+}
+
+.font-kufi {
+  font-family: var(--font-kufi);
+}
+
+.font-changa {
+  font-family: var(--font-changa);
+}
+
+.font-messiri {
+  font-family: var(--font-messiri);
+}
+
+.font-mada {
+  font-family: var(--font-mada);
+}
+
+.font-naskh {
+  font-family: var(--font-naskh);
+}
+
+.font-rubik {
+  font-family: var(--font-rubik);
+}
+
+.font-vazirmatn {
+  font-family: var(--font-vazirmatn);
+}
+
+.font-jakarta {
+  font-family: var(--font-jakarta);
+}
+
+.font-outfit {
+  font-family: var(--font-outfit);
+}
+
+.font-dmsans {
+  font-family: var(--font-dmsans);
+}
+
+.font-manrope {
+  font-family: var(--font-manrope);
+}
+
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+.font-cormorant {
+  font-family: var(--font-cormorant);
+}
+
+.font-sora {
+  font-family: var(--font-sora);
+}
+
+.font-firacode {
+  font-family: var(--font-firacode);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek thin scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

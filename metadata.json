@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Zill | Precision Utility",
+  "description": "Precision scientific calculator and everyday utility with encrypted stealth messaging vault, built-in media editor, and Manon AI security console.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
